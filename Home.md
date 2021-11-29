@@ -38,13 +38,10 @@ https://docs.unity3d.com/Packages/com.unity.addressables@1.17/manual/index.html
    2. Regular Project build
  * Addressables update
    1. Create NetworkResource asset
-   2. Build addressable groups
+   2. Update addressable content (link below)
    3. Upload bundle to CDN
    4. Do not required Regular Project build
-> In `AddressableAssetSettings` need to select checkbox option `Build Remote Catalog` and write `Player Version Override`, 
-     it's always will created same _catalog.json_ name for future update. On every game start, 
-     addressable will download this _catalog.json_ and update asset bundles information.
 
-
+> update content workflow: https://docs.unity3d.com/Packages/com.unity.addressables@1.17/manual/ContentUpdateWorkflow.html
  
 
